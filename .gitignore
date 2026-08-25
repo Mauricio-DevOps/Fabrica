@@ -1,0 +1,3 @@
+.build_fabrica/
+outputs/**/*.png
+outputs/**/*.ndjson
