@@ -1,7 +1,7 @@
 # Base de Gestão — Alumínio Maciel
 
 Status: diagnóstico inicial em construção  
-Última atualização: 25 de agosto de 2026
+Última atualização: 7 de setembro de 2026
 
 ## 1. Contexto da sucessão
 
@@ -51,6 +51,18 @@ Observação: os nomes técnicos das etapas e das máquinas devem ser validados 
 | Clientes e recebimentos | Registros históricos insuficientes | Risco de dependência, inadimplência e cobrança falha |
 | RH | Registro e rotina de pessoal descritos como incorretos/desorganizados | Passivo trabalhista e baixa previsibilidade operacional |
 | Imóvel | Possível mudança | Novo custo fixo sem viabilidade demonstrada |
+
+### Evidência comercial disponível — HP Utilidades
+
+Foram analisados sete pedidos da HP Utilidades, numerados de 98 a 104, emitidos entre 2 e 30 de julho de 2026. Os documentos registram:
+
+- 7 pedidos em 29 dias, com intervalo médio de aproximadamente 5 dias entre pedidos.
+- 10.190 unidades de produtos, distribuídas por 9 itens.
+- R$ 90.695,94 em produtos; R$ 91.679,69 quando incluídas as diárias de funcionário cobradas nos pedidos.
+- Itens e quantidades no período: Marmita 14 (2.060), Forma de Bolo 22 (1.675), Caneco 14 (1.538), Forma de Bolo 18 (1.325), Lava Arroz (1.200), Caneco 12 (700), Forma de Torta 30 (590), Filtra Óleo (585) e Cuscuzeiro (517).
+- Preços unitários mantiveram-se constantes por produto nos documentos analisados.
+
+Leitura gerencial: há evidência de demanda recorrente e uma possível linha inicial enxuta. Isso **não prova** faturamento recebido, margem, continuidade do cliente, prazo de pagamento ou capacidade produtiva necessária. Antes de assumir custos fixos, confirmar com a HP: previsão de compras, mix, volumes, preços, prazo de pagamento, exigência de nota fiscal, entrega e padrão de qualidade.
 
 ## 6. Estrutura de liderança proposta — 90 dias
 
@@ -117,4 +129,3 @@ Tecnologia é uma ferramenta de gestão, não um fim: nos primeiros meses, o pap
 - Estoque de matéria-prima, componentes e produto acabado.
 - Custo e margem por produto.
 - Custos fixos mensais e saldo de caixa.
-
